@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ejercicios_de if y else y Switch/1.0.0": {
+        "runtime": {
+          "ejercicios_de if y else y Switch.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ejercicios_de if y else y Switch/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

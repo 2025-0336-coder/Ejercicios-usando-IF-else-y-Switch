@@ -1,0 +1,14 @@
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\bin\Debug\net10.0\ejercicios_de if y else y Switch.exe
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\bin\Debug\net10.0\ejercicios_de if y else y Switch.deps.json
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\bin\Debug\net10.0\ejercicios_de if y else y Switch.runtimeconfig.json
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\bin\Debug\net10.0\ejercicios_de if y else y Switch.dll
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\bin\Debug\net10.0\ejercicios_de if y else y Switch.pdb
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\obj\Debug\net10.0\ejercicios_de if y else y Switch.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\obj\Debug\net10.0\ejercicios_de if y else y Switch.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\obj\Debug\net10.0\ejercicios_de if y else y Switch.AssemblyInfo.cs
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\obj\Debug\net10.0\ejercicios_de if y else y Switch.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\obj\Debug\net10.0\ejercicios_de if y else y Switch.dll
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\obj\Debug\net10.0\refint\ejercicios_de if y else y Switch.dll
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\obj\Debug\net10.0\ejercicios_de if y else y Switch.pdb
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\obj\Debug\net10.0\ejercicios_de if y else y Switch.genruntimeconfig.cache
+C:\Users\DELL\source\repos\ejercicios_de if y else y Switch\obj\Debug\net10.0\ref\ejercicios_de if y else y Switch.dll

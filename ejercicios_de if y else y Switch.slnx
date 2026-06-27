@@ -1,0 +1,23 @@
+<Solution>
+  <Project Path="../ejercicio.-/ejercicio.-.csproj" />
+  <Project Path="../ejercicio1.-/ejercicio1.-.csproj" />
+  <Project Path="../ejercicio10.-/ejercicio10.-.csproj" Id="2be57e10-3964-46a4-b076-d5c12b2d83ca" />
+  <Project Path="../ejercicio11.-/ejercicio11.-.csproj" Id="40e2ebb1-bd41-4dd8-af45-e39b915ca4ae" />
+  <Project Path="../ejercicio12.-/ejercicio12.-.csproj" Id="f648c36c-08a8-43bf-8dcf-e0a88a652b9d" />
+  <Project Path="../ejercicio13.-/ejercicio13.-.csproj" Id="636f89ec-e8b5-43d9-88b1-2fd98d84717d" />
+  <Project Path="../ejercicio14.-/ejercicio14.-.csproj" Id="849bcdaf-ac50-4f2b-8717-e6140fbb1cc5" />
+  <Project Path="../ejercicio15.-/ejercicio15.-.csproj" Id="c5e56fca-c5dd-4761-8863-fe30f7525866" />
+  <Project Path="../ejercicio16.-/ejercicio16.-.csproj" Id="b537ea27-4f7d-4928-9718-591f59ee51d0" />
+  <Project Path="../ejercicio17/ejercicio17.csproj" Id="e74f0ebc-5452-449f-9935-bbced9e68d8e" />
+  <Project Path="../ejercicio18/ejercicio18.csproj" Id="dcb395f5-a0a6-4db2-a996-58bd72740899" />
+  <Project Path="../ejercicio19/ejercicio19.csproj" Id="a63b3ae2-1494-438b-8cbd-5822e0f9eacc" />
+  <Project Path="../ejercicio20/ejercicio20.csproj" Id="b9103ee7-47d5-4e95-bd4f-be7a742b5d22" />
+  <Project Path="../ejercicio3.-/ejercicio3.-.csproj" />
+  <Project Path="../ejercicio4.-/ejercicio4.-.csproj" />
+  <Project Path="../ejercicio5.-/ejercicio5.-.csproj" Id="d9fb3920-8a33-4600-b891-8c2068353c39" />
+  <Project Path="../ejercicio6.-/ejercicio6.-.csproj" Id="cf081021-7979-4053-aa24-fadae6eb24b0" />
+  <Project Path="../ejercicio7.-/ejercicio7.-.csproj" Id="cc4f5a46-7e6a-4197-9708-96ffb183e2ad" />
+  <Project Path="../ejercicio8,/ejercicio8,..csproj" Id="cf42ee7e-f807-4e53-bb71-dcc8d70d7f88" />
+  <Project Path="../ejercicio9.-/ejercicio9.-.csproj" Id="c1d70357-1a2f-4978-a4e4-243e20da841a" />
+  <Project Path="ejercicios_de if y else y Switch.csproj" />
+</Solution>
